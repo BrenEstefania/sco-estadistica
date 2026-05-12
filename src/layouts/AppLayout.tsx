@@ -6,6 +6,7 @@ export default function AppLayout() {
     <>
       <header style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0.5rem 1rem', background: 'white', borderBottom: '1px solid #eee' }}>
         <h1 style={{ margin: 0 }}>MENU</h1>
+        <h1>DOCKER Y CI/CD FUNCIONAN 🚀</h1>
         <button
           style={{
             padding: '0.5rem 1rem',
