@@ -1,10 +1,16 @@
-name: CI/CD Docker
+name: CI/CD React Docker
 
 on:
   push:
     branches:
       - main
       - develop
+      - feature/**
+
+pull_request:
+    branches:
+      - develop
+      - main
 
 jobs:
   build:
@@ -14,7 +20,7 @@ jobs:
       - name: Clonar repositorio
         uses: actions/checkout@v4
 
-      - name: Instalar Node
+      - name: Instalar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -22,7 +28,7 @@ jobs:
       - name: Instalar dependencias
         run: npm install
 
-      - name: Construir aplicación
+      - name: Ejecutar build
         run: npm run build
 
       - name: Construir Docker
